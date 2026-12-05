@@ -1,12 +1,21 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="facebook-domain-verification" content="eo7n4rffa18krutduv2461uto5i3qd" />
-  <title>Picks el Economista | PRONÓSTICOS DEPORTIVOS</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Meta Pixel Code -->
+<meta name="facebook-domain-verification" content="eo7n4rffa18krutduv2461uto5i3qd">
+
+<title>Picks el Economista | Análisis Deportivo</title>
+
+<meta name="description" content="Únete gratis a Picks el Economista. Análisis estadístico, pronósticos deportivos y mercados de fútbol y NBA.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- META PIXEL -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -16,172 +25,392 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
+
 fbq('init', '25929977996619492');
 fbq('track', 'PageView');
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=25929977996619492&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
-  
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap" rel="stylesheet">
 
-  <style>
-    *{box-sizing:border-box;margin:0;padding:0}
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=25929977996619492&ev=PageView&noscript=1"/>
+</noscript>
+<!-- FIN META PIXEL -->
 
-    body{
-      font-family:'Poppins',sans-serif;
-      background:linear-gradient(135deg,#0f4c34,#ffffff);
-      min-height:100vh;
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      padding:20px;
-      color:#fff;
-    }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    .container{
-      max-width:480px;
-      width:100%;
-      background:linear-gradient(180deg,#0b0f1f,#0b0f1f);
-      border-radius:26px;
-      padding:34px 26px;
-      box-shadow:0 0 45px rgba(0,0,0,0.6);
-      border:1px solid rgba(255,255,255,0.08);
-    }
+:root {
+  --gold: #e8bd63;
+  --gold-light: #ffdf94;
+  --dark: #090b10;
+  --panel: #131720;
+  --muted: #a7aab3;
+}
 
-    .badge{
-      background:linear-gradient(90deg,#0088cc,#00c9b7);
-      color:#000;
-      display:inline-block;
-      padding:6px 16px;
-      border-radius:30px;
-      font-size:12px;
-      margin-bottom:14px;
-      font-weight:800;
-      letter-spacing:1px;
-    }
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: var(--dark);
+  color: white;
+  min-height: 100vh;
+  padding: 25px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow-x: hidden;
+}
 
-    h1{
-      font-size:30px;
-      font-weight:900;
-      line-height:1.1;
-      margin-bottom:10px;
-      color:#00ffe5;
-    }
+body::before {
+  content: "";
+  position: fixed;
+  width: 400px;
+  height: 400px;
+  background: rgba(232,189,99,.09);
+  filter: blur(110px);
+  top: -160px;
+  left: -130px;
+  pointer-events: none;
+}
 
-    h1 span{
-      font-size:26px;
-      margin-left:6px;
-    }
+body::after {
+  content: "";
+  position: fixed;
+  width: 350px;
+  height: 350px;
+  background: rgba(31,82,123,.12);
+  filter: blur(110px);
+  bottom: -150px;
+  right: -100px;
+  pointer-events: none;
+}
 
-    .desc{
-      font-size:14px;
-      opacity:0.95;
-      margin-bottom:22px;
-    }
+.container {
+  width: 100%;
+  max-width: 460px;
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(160deg,#171c27,#0c0f16 70%);
+  border: 1px solid rgba(232,189,99,.3);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 70px rgba(0,0,0,.55);
+}
 
-    .grid{
-      display:grid;
-      grid-template-columns:1fr 1fr;
-      gap:14px;
-      margin-bottom:22px;
-    }
+.top-line {
+  height: 4px;
+  background: linear-gradient(90deg,#98702c,#ffdf94,#98702c);
+}
 
-    .card{
-      background:#0f142b;
-      border-radius:14px;
-      padding:14px 10px;
-      text-align:center;
-      border:1px solid rgba(255,255,255,0.08);
-      font-size:13px;
-    }
+.content {
+  padding: 30px 25px;
+  text-align: center;
+}
 
-    .card span{
-      display:block;
-      font-size:22px;
-      margin-bottom:6px;
-    }
+.logo {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: var(--gold);
+  font-weight: 800;
+  margin-bottom: 24px;
+}
 
-    .cta{
-      display:block;
-      width:100%;
-      background:#00ffe5;
-      color:#000;
-      padding:18px;
-      border-radius:16px;
-      font-weight:900;
-      text-decoration:none;
-      text-align:center;
-      letter-spacing:0.5px;
-      transition:0.3s;
-      margin-top:10px;
-      position:relative;
-      overflow:hidden;
-    }
+.logo span {
+  display: block;
+  color: white;
+  font-size: 10px;
+  letter-spacing: 5px;
+  margin-top: 6px;
+  opacity: .7;
+}
 
-    .cta::after{
-      content:"";
-      position:absolute;
-      top:0;
-      left:-100%;
-      width:100%;
-      height:100%;
-      background:linear-gradient(120deg,transparent,rgba(255,255,255,0.6),transparent);
-      animation:shine 2.5s infinite;
-    }
+.badge {
+  display: inline-block;
+  padding: 8px 15px;
+  background: rgba(232,189,99,.1);
+  border: 1px solid rgba(232,189,99,.35);
+  border-radius: 30px;
+  color: var(--gold-light);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 19px;
+}
 
-    @keyframes shine{
-      to{left:100%}
-    }
+h1 {
+  font-size: clamp(27px,7vw,36px);
+  font-weight: 900;
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
 
-    .cta:hover{transform:scale(1.04)}
+h1 span {
+  color: var(--gold);
+}
 
-    .trust{
-      margin-top:18px;
-      font-size:13px;
-      opacity:0.85;
-      text-align:center;
-    }
+.subtitle {
+  color: var(--gold-light);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
 
-  </style>
+.description {
+  color: #c4c6cc;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.divider {
+  width: 55px;
+  height: 2px;
+  background: var(--gold);
+  margin: 0 auto 25px;
+}
+
+.section-title {
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 16px;
+  letter-spacing: 1px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 11px;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: linear-gradient(145deg,#1d2430,#131720);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: 13px;
+  padding: 17px 8px;
+  transition: .25s;
+}
+
+.card:hover {
+  border-color: var(--gold);
+  transform: translateY(-3px);
+}
+
+.card .icon {
+  font-size: 26px;
+  margin-bottom: 9px;
+}
+
+.card h3 {
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.benefits {
+  text-align: left;
+  background: rgba(232,189,99,.06);
+  border: 1px solid rgba(232,189,99,.16);
+  border-radius: 14px;
+  padding: 17px;
+  margin-bottom: 24px;
+}
+
+.benefits h3 {
+  color: var(--gold-light);
+  font-size: 12px;
+  margin-bottom: 13px;
+}
+
+.benefits p {
+  font-size: 11px;
+  color: #d5d6dc;
+  margin: 11px 0;
+  line-height: 1.5;
+}
+
+.benefits p span {
+  color: var(--gold);
+  margin-right: 8px;
+}
+
+.cta {
+  display: block;
+  width: 100%;
+  padding: 19px 12px;
+  border-radius: 12px;
+  text-decoration: none;
+  text-align: center;
+  background: linear-gradient(110deg,#c9973d,#ffe09a,#c9973d);
+  background-size: 200% auto;
+  color: #111;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: .4px;
+  box-shadow: 0 7px 25px rgba(232,189,99,.2);
+  transition: .3s;
+}
+
+.cta:hover {
+  background-position: right center;
+  transform: translateY(-2px);
+}
+
+.cta small {
+  display: block;
+  font-size: 9px;
+  margin-top: 6px;
+  font-weight: 700;
+}
+
+.free {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.footer {
+  border-top: 1px solid rgba(255,255,255,.07);
+  padding: 19px 15px;
+  text-align: center;
+}
+
+.footer p {
+  font-size: 10px;
+  color: #9296a1;
+  line-height: 1.8;
+}
+
+.footer strong {
+  color: var(--gold);
+}
+
+@media(max-width:360px) {
+  .content {
+    padding: 25px 17px;
+  }
+  h1 {
+    font-size: 27px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <div class="container">
+<div class="container">
+<div class="top-line"></div>
 
-    <div class="badge">🔥 PICKS DEPORTIVOS</div>
+<main class="content">
 
-    <h1>PICKS EL ECONOMISTA <span>📊💰</span></h1>
+  <div class="logo">
+    PICKS EL ECONOMISTA
+    <span>ANÁLISIS · ESTRATEGIA · DEPORTE</span>
+  </div>
 
-    <p class="desc">
-      Bienvenido a nuestra comunidad de pronósticos deportivos, te invito a que seas parte de los mejores aqui 👇🔥
-    </p>
+  <div class="badge">📊 COMUNIDAD DE ANÁLISIS DEPORTIVO</div>
 
-    <div class="grid">
-      <div class="card"><span>⚽</span>Fútbol Diario</div>
-      <div class="card"><span>🏀</span>NBA Picks</div>
-      <div class="card"><span>🎯</span>Estrategias</div>
-      <div class="card"><span>📈</span>Gestión de banca</div>
+  <h1>EL DEPORTE<br><span>CON VISIÓN</span></h1>
+
+  <div class="subtitle">
+    DATOS ANTES QUE INTUICIONES
+  </div>
+
+  <p class="description">
+    Descubre una comunidad enfocada en el análisis estadístico
+    de eventos deportivos, selección de mercados y pronósticos
+    para tus apuestas.
+  </p>
+
+  <div class="divider"></div>
+
+  <h2 class="section-title">NUESTROS ANÁLISIS</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="icon">⚽</div>
+      <h3>FÚTBOL</h3>
+      <p>Estadísticas y mercados</p>
     </div>
 
-    <a href="https://t.me/+b2BE6XaR178yNmNh"
-   target="_blank"
-   class="cta"
-   id="joinTelegram"
-   onclick="fbq('trackCustom', 'TelegramJoinClick')">
-   ⭐️ ÚNETE AL CANAL DE PRONÓSTICOS GRATIS AQUI 
-</a>
+    <div class="card">
+      <div class="icon">🏀</div>
+      <h3>NBA</h3>
+      <p>Puntos y hándicaps</p>
+    </div>
 
-    <div class="trust">
-      Esta es una invitación para unirte a nuestra comunidad de verdes totalmente gratis 🇪🇨
+    <div class="card">
+      <div class="icon">🎯</div>
+      <h3>PRONÓSTICOS</h3>
+      <p>Selección de mercados</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📈</div>
+      <h3>ESTADÍSTICAS</h3>
+      <p>Análisis y tendencias</p>
     </div>
 
   </div>
 
+  <div class="benefits">
+    <h3>¿QUÉ ENCONTRARÁS EN EL CANAL?</h3>
+
+    <p><span>✓</span> Análisis de encuentros deportivos.</p>
+    <p><span>✓</span> Pronósticos gratuitos.</p>
+    <p><span>✓</span> Mercados seleccionados por estadísticas.</p>
+    <p><span>✓</span> Seguimiento de resultados.</p>
+  </div>
+
+  <a
+    href="https://t.me/+zuUDFdpmhWxjMDkx"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="cta"
+    id="joinTelegram">
+
+    🚀 UNIRME AL CANAL GRATIS
+
+    <small>ENTRA A NUESTRA COMUNIDAD EN TELEGRAM</small>
+  </a>
+
+  <p class="free">
+    🇪🇨 Comunidad abierta · Acceso gratuito
+  </p>
+
+</main>
+
+<footer class="footer">
+  <p>
+    <strong>PICKS EL ECONOMISTA</strong><br>
+    Análisis deportivo basado en estadísticas.
+    <br><br>
+    Las apuestas deportivas implican riesgos.
+    No existen pronósticos ni ganancias garantizadas.
+    Apuesta responsablemente.
+  </p>
+</footer>
+
+</div>
+
+<script>
+document.getElementById('joinTelegram').addEventListener('click', function() {
+  if (typeof fbq === 'function') {
+    fbq('trackCustom', 'TelegramJoinClick');
+  }
+});
+</script>
+
 </body>
 </html>
-
-
-
